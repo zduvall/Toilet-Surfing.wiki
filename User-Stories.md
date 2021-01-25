@@ -3,7 +3,7 @@
 - [Authorization](https://github.com/zduvall/Toilet-Surfing/wiki/User-Stories#authorization)
 - [Sign Up](https://github.com/zduvall/Toilet-Surfing/wiki/User-Stories#sign-up)
 - [Nav Bar](https://github.com/zduvall/Toilet-Surfing/wiki/User-Stories#nav-bar)
-- [View Bathrooms](https://github.com/zduvall/Toilet-Surfing/wiki/User-Stories#view-bathrooms)
+- [View and Book Bathrooms](https://github.com/zduvall/Toilet-Surfing/wiki/User-Stories#view-and-book-bathrooms)
 - [View Specific Bathroom](https://github.com/zduvall/Toilet-Surfing/wiki/User-Stories#view-specific-bathroom)
 - [Create Bathroom](https://github.com/zduvall/Toilet-Surfing/wiki/User-Stories#create-bathroom)
 - [Review Bathroom](https://github.com/zduvall/Toilet-Surfing/wiki/User-Stories#review-bathroom)
@@ -127,7 +127,7 @@ As a **logged-in or logged-out user**, I want to **see a Nav Bar** at the top of
    - **Then** I will be redirected via the href on the anchor tag to `/users/:UserId(\\d+)` where the id is the current user
    - I will see all bathrooms I own and when I click on a specific bathroom, I will see usernames associated with bookings
 
-## _View Bathrooms_
+## _View and Book Bathrooms_
 
 As a **logged in user** I want to **view a list of bathrooms** so that **I can find bathrooms to use.**
 
