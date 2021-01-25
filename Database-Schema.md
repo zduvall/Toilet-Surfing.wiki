@@ -6,10 +6,10 @@ Schema for PostgresQL using Sequelize ORM
 
 | Attribute Name | Attribute Type |             Constraints            |
 |:--------------:|:--------------:|:----------------------------------:|
-| id             | int            | not null, primary key              |
+| id             | INT            | not null, primary key              |
 | username       | STRING         | not null, unique, 30 chars or less |
 | email          | STRING         | not null, unique, 255 chars or less|
-| hashedPassword | STRING.        | not null, STRING.BINARY            |
+| hashedPassword | STRING         | not null, STRING.BINARY            |
 | createdAt      | datetime       | not null                           |
 | updatedAt      | datetime       | not null                           |
 
@@ -25,8 +25,8 @@ Schema for PostgresQL using Sequelize ORM
 ## Bathrooms 
 |   Attribute Name   | Attribute Type |            Constraints            |
 |:------------------:|:--------------:|:---------------------------------:|
-| id                 | int            | not null, primary key             |
-| bathroomOwnerId    | int            | not null, references Users table  |
+| id                 | INT            | not null, primary key             |
+| bathroomOwnerId    | INT            | not null, references Users table  |
 | name               | STRING         | not null, unique, 50 chars or less|
 | description        | STRING         | 1000 chars or less                |
 | picture            | STRING         | 2083 chars or less                |
@@ -56,9 +56,9 @@ Schema for PostgresQL using Sequelize ORM
 
 | Attribute Name | Attribute Type |         Constraints        |
 |:--------------:|:--------------:|:--------------------------:|
-| id             | int            | not null, primary key      |
-| userId         | int            | references Users table     |
-| bathroomId     | int            | references Bathrooms table |
+| id             | INT            | not null, primary key      |
+| userId         | INT            | references Users table     |
+| bathroomId     | INT            | references Bathrooms table |
 | dateTime       | DATE           | not null                   |
 | timeLength     | INT            | not null                   |
 | createdAt      | datetime       | not null                   |
@@ -76,9 +76,9 @@ Schema for PostgresQL using Sequelize ORM
 
 | Attribute Name | Attribute Type |         Constraints        |
 |:--------------:|:--------------:|:--------------------------:|
-| id             | int            | not null, primary key      |
-| userId         | int            | references Users table     |
-| bathroomId     | int            | references Bathrooms table |
+| id             | INT            | not null, primary key      |
+| userId         | INT            | references Users table     |
+| bathroomId     | INT            | references Bathrooms table |
 | createdAt      | datetime       | not null                   |
 | updatedAt      | datetime       | not null                   |
 
@@ -93,9 +93,9 @@ Schema for PostgresQL using Sequelize ORM
 
 | Attribute Name | Attribute Type |         Constraints         |
 |:--------------:|:--------------:|:---------------------------:|
-| id             | int            | not null, primary key       |
-| reviewerId     | int            | references Users table      |
-| bathroomId     | int            | references Bathrooms table  |
+| id             | INT            | not null, primary key       |
+| reviewerId     | INT            | references Users table      |
+| bathroomId     | INT            | references Bathrooms table  |
 | reviewText     | STRING         | not null, 1000 chars or less|
 | cleanliness    | INT            | not null, 1 - 5             |
 | atmosphere     | INT            | not null, 1 - 5             |
