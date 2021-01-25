@@ -21,3 +21,7 @@ API routes are not user-facing and should only be used by developers.
 * DELETE `/:bathroomId/review`: delete review
 * POST `/:bathroomId/fav`: create new favorite bathroom
 * DLETE `/:bathroomId/fav`: delete favorite bathroom
+
+
+# /api/bookings
+* GET: return all bookings for logged in user
