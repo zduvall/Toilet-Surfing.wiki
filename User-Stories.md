@@ -107,7 +107,7 @@ As a **logged-in or logged-out user**, I want to **see a Nav Bar** at the top of
   - Logged out:
     - Bathrooms, Log In, Sign Up
 - What will be displayed on the user profile dropdown?
-  - Username, email, my bookings, my toilets, logout
+  - Username, email, my bookings, my toilets, messages, logout
 - How will the nav bar allow a user to logout?
   - There will be an option to logout on the profile dropdown
 - When a user clicks the logout button, what page will they be redirected to?
@@ -126,6 +126,8 @@ As a **logged-in or logged-out user**, I want to **see a Nav Bar** at the top of
 4. **When** I click on "my toilets" in the profile dropdown
    - **Then** I will be redirected via the href on the anchor tag to `/users/:UserId(\\d+)` where the id is the current user
    - I will see all bathrooms I own and when I click on a specific bathroom, I will see usernames associated with bookings
+5. **When** I click on "messages" in the profile dropdown
+   - **Then** I will be directed to `/messages` where I will see all the users I have messaged
 
 ## _View and Book Bathrooms_
 
@@ -244,23 +246,6 @@ As a **logged in user**, I want to be able to **review bathrooms** so that I and
 
 # User Stories Stretch Goals
 
-## _Mark a Bathroom as Favorite_
-
-As a **logged-in-user** I want to be able to **favorite** a bathroom, so that I can I keep a record of my **favorite bathrooms** that I’ve used or want to use.
-
-### Questions
-
-* How would the page let the user know a bathroom has been “favorited”?
-  * It changes the color of the star next to the bathroom.
-* How would the app update the database with the “favorited” bathrooms?
-  * We will use sequelize to create a new entry in the joins table
-
-### Acceptance Criteria
-
-**Given** I am a user that’s signed in.
-  1. **When** I click to **favorite a bathroom** 
-      * **Then** the new bathroom appears listed.
-
 ## _View User Page_
 
 As a **logged in user**, I want to be able to **view my own and others' user page** so that I can **see bathrooms I or others own**.
@@ -288,37 +273,37 @@ As a **logged in user**, I want to be able to **view my own and others' user pag
 2. **When** I click on the bathroom names of bathrooms in my forest
    - **Then** I will be redirected to that bathrooms detailed page view at `/bathrooms/:id(\\d+)`
 
-## _Climber Score_
+## _Mark a Bathroom as Favorite_
 
-As a **logged in user**, I want to **know my "Climber Score"**, so I can **be motivated to get out there and climb more bathrooms**.
-
-### Questions
-
-- Where will a user a climb score?
-  - In a [user page](https://github.com/zduvall/Toilet-Surfing/wiki/User-Stories#view-own-forest-and-climber-score) at `/users/:id(\\d+)`
-- How will a user's climb score be calculated?
-  - By adding up the number of bathrooms they have climbed with more difficult bathrooms being worth more points.
-  - We will have a function that calculates a user's climb score that can be invoked here and potentially in our stretch goal below
-
-### Acceptance Criteria
-
-**Given** that I'm a logged-in user and
-
-1.  **When** I'm on a `/users/:id(\\d+)` route
-    - **Then** I will see a Climber Score near the top of the screen under "`userName`'s Forest"
-
-As a **logged-in-user** I want to be able to **favorite** a bathroom, so that I can I keep a record of my **favorited bathrooms** that I’ve climbed or want to climb in my personal **forest**.
+As a **logged-in-user** I want to be able to **favorite** a bathroom, so that I can I keep a record of my **favorite bathrooms** that I’ve used or want to use.
 
 ### Questions
 
-- How would the page let the user know a bathroom has been “favorited”?
-  - It changes the color of the word "favorite" when they click on it next to the bathroom.
-- How would the app update the database with the “favorited” bathrooms?
-  - We will use sequelize to toggle the `favStatus` from the default `false` to true.
+* How would the page let the user know a bathroom has been “favorited”?
+  * It changes the color of the star next to the bathroom.
+* How would the app update the database with the “favorited” bathrooms?
+  * We will use sequelize to create a new entry in the joins table
 
 ### Acceptance Criteria
 
 **Given** I am a user that’s signed in.
+  1. **When** I click to **favorite a bathroom** 
+      * **Then** the new bathroom appears listed.
 
-1. **When** I click on add **favorite bathroom**
-   - **Then** the new bathroom appears listed.
+## _Messaging_
+
+As a **logged-in-user** I want to be able to **message** another user, so that I can **coordinate bookings or otherwise communicate**.
+
+### Questions
+
+* Who can a user message?
+  * Any other user by clicking on message on that user's profile
+* How would the user see messages they have already sent
+  * Via the profile dropdown menu
+
+### Acceptance Criteria
+
+**Given** I am a user that’s signed in.
+  1. **When** I message another user. 
+      * **Then** that message will appear in the other users messages.
+
