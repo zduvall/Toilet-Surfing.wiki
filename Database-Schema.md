@@ -1,8 +1,8 @@
 Schema for PostgresQL using Sequelize ORM
 
-![Toilet Surfing Database Schema](https://drive.google.com/uc?export=view&id=1bizP1aOhGEWwmidnACb2tJIEFFiJ7KHf)
+![Toilet Surfing Database Schema](https://drive.google.com/uc?export=view&id=1TDGTklyu1SFp0DcDedahh3zMASgwwHJF)
 
-DB Schema can also be viewed [here](https://drive.google.com/file/d/1bizP1aOhGEWwmidnACb2tJIEFFiJ7KHf/view?usp=sharing).
+DB Schema can also be viewed [here](https://drive.google.com/file/d/1TDGTklyu1SFp0DcDedahh3zMASgwwHJF/view?usp=sharing).
 
 ## Users
 
