@@ -7,9 +7,6 @@ The project was made by Zachary Duvall as a student at App Academy.
 ## [Feature List](https://github.com/zduvall/Toilet-Surfing/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product, MVP
 
-## [User Stories and Acceptance Criteria](https://github.com/zduvall/Toilet-Surfing/wiki/User-Stories)
-List of user stories for each feature and their respective acceptance criteria
-
 ## [Database Schema](https://github.com/zduvall/Toilet-Surfing/wiki/Database-Schema)
 Schema of the PostgresQL database
 
@@ -18,3 +15,6 @@ API routes that return JSON and that will be used by the frontend routes for acc
 
 ## [Routes - Backend](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Backend)
 Routes that return an HTML page that the user can interact with
+
+## [User Stories and Acceptance Criteria](https://github.com/zduvall/Toilet-Surfing/wiki/User-Stories)
+List of user stories for each feature and their respective acceptance criteria
