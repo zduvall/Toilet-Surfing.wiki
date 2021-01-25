@@ -36,6 +36,8 @@ Schema for PostgresQL using Sequelize ORM
 | administrativeArea | STRING         | not null, 255 chars or less       |
 | postalCode         | STRING         | not null, 15 chars or less        |
 | country            | STRING         | not null, 255 chars or less       |
+| lat                | DECIMAL        | not null, 2 before, 8 after dec   |
+| lng                | DECIMAL        | not null, 2 before, 8 after dec   |
 | createdAt          | datetime       | not null                          |
 | updatedAt          | datetime       | not null                          |
 
