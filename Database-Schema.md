@@ -60,7 +60,7 @@ Schema for PostgresQL using Sequelize ORM
 | userId         | INT            | references Users table     |
 | bathroomId     | INT            | references Bathrooms table |
 | dateTime       | DATE           | not null                   |
-| timeLength     | INT            | not null, 1 - 8            |
+| timeLength     | INT            | not null, 1 - 16           |
 | createdAt      | DATETIME       | not null                   |
 | updatedAt      | DATETIME       | not null                   |
 
@@ -70,7 +70,7 @@ Schema for PostgresQL using Sequelize ORM
 ### Other details
 * This join table will keep track of users booking bathrooms
 * `dateTime` represents the time a booking starts
-* `timeLength` will be stored as an integer representing 15-minute increments, must be between 1 and 8
+* `timeLength` will be stored as an integer representing 15-minute increments, must be between 1 and 16
 
 ## UserFavBathrooms 
 
