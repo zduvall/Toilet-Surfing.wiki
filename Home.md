@@ -10,10 +10,10 @@ Schema of the PostgresQL database
 ## [MVP Feature List](https://github.com/zduvall/Toilet-Surfing/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product, MVP
 
-## [Routes - Frontend](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Frontend)
+## [Routes (frontend)](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-(frontend))
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
-## [Routes - Backend](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Backend)
+## [Routes - (backend)](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-(backend))
 Routes that return an HTML page that the user can interact with
 
 ## [User Stories and Acceptance Criteria](https://github.com/zduvall/Toilet-Surfing/wiki/User-Stories)
