@@ -306,4 +306,3 @@ As a **logged-in-user** I want to be able to **message** another user, so that I
 **Given** I am a user that’s signed in.
   1. **When** I message another user. 
       * **Then** that message will appear in the other users messages.
-
