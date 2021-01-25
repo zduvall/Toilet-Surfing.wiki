@@ -7,7 +7,7 @@
 * [`/messages`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Frontend#messages)
 
 ## `/`
-Home Page
+* Display home page
 * NavBar will allow for login and signup modals or user dropdown modal depending on logged in or not
 
 ## `/bathrooms`
