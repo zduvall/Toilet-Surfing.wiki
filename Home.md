@@ -13,8 +13,8 @@ List of user stories for each feature and their respective acceptance criteria
 ## [Database Schema](https://github.com/zduvall/Toilet-Surfing/wiki/Database-Schema)
 Schema of the PostgresQL database
 
-## [API Documentation](https://github.com/zduvall/Toilet-Surfing/wiki/API-Documentation)
+## [Routes - Frontend](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Frontend)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
-## [Frontend Routes](https://github.com/zduvall/Toilet-Surfing/wiki/Frontend-Routes)
+## [Routes - Backend](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Backend)
 Routes that return an HTML page that the user can interact with
