@@ -1,43 +1,53 @@
 Schema for PostgresQL using Sequelize ORM
 
-![GoodTrees Database Schema](https://drive.google.com/uc?export=view&id=1SlWtorWiOp1sRbkki3jiWvlKSF3F048w)
+![Toilet Surfing Database Schema](https://drive.google.com/uc?export=view&id=1gTHUZdVfXqeJ7hyVz2I6cH_mZJh1KcMS)
 
 ## Users
 
 | Attribute Name | Attribute Type |             Constraints            |
 |:--------------:|:--------------:|:----------------------------------:|
 | id             | int            | not null, primary key              |
-| username       | string         | not null, unique, 20 chars or less |
+| username       | string         | not null, unique, 30 chars or less |
 | email          | string         | not null, unique, 255 chars or less|
 | hashedPassword | string         | not null, STRING.BINARY            |
 | createdAt      | datetime       | not null                           |
 | updatedAt      | datetime       | not null                           |
 
 ### Model Associations:
-* Sequelize `User` `hasMany` `models.Review`
-* Sequelize `User` `hasMany` `models.Tree`
-* Sequelize `User` `belongsToMany` `models.Tree` through `ForestConnection` join table, `otherKey: 'treeId'`, `foreignKey: 'userId'` as `forestTrees`
-* Sequelize `User` `belongsToMany` `models.Tree` through `Review` join table, `otherKey: 'treeId'`, `foreignKey: 'reviewerId'` as `reviewedTrees`
+* Sequelize `User` `hasMany` `models.Review`, `foreignKey: 'reviewerId'`
+* Sequelize `User` `hasMany` `models.Bathroom`, `foreignKey: 'bathroomOwnerId'`
+* Sequelize `User` `belongsToMany` `models.Bathroom` through `UserBookBathroom` join table, `otherKey: 'bathroomId'`, `foreignKey: 'userId'` as `userBookBathrooms`
+* Sequelize `User` `belongsToMany` `models.Bathroom` through `UserFavBathroom` join table, `otherKey: 'bathroomId'`, `foreignKey: 'userId'` as `userFavBathrooms`
+* Sequelize `User` `belongsToMany` `models.Bathroom` through `Review` join table, `otherKey: 'treeId'`, `foreignKey: 'reviewerId'` as `UserReviewBathrooms`
 ### Other details
 * `hashedPassword` - type of STRING.BINARY in sequelize
 
-## Trees 
-| Attribute Name | Attribute Type |             Constraints            |
-|:--------------:|:--------------:|:----------------------------------:|
-| id             | int            | not null, primary key              |
-| name           | string         | not null, unique, 30 chars or less |
-| cityState      | string         | not null, 40 chars or less         |
-| detLocation    | text           | not null, unique                   |
-| coordinates    | string         | unique, 255 chars or less          |
-| description    | text           | not null                           |
-| adderId        | int            | not null, references Users table   |
-| createdAt      | datetime       | not null                           |
-| updatedAt      | datetime       | not null                           |
+## Bathrooms 
+|   Attribute Name   | Attribute Type |            Constraints           |
+|:------------------:|:--------------:|:--------------------------------:|
+| id                 | int            | not null, primary key            |
+| bathroomOwnerId    | int            | not null, references Users table |
+| name               | STRING(50)     | not null, unique                 |
+| description        | STRING(1000)   |                                  |
+| picture            | STRING(2083)   |                                  |
+| streetNumber       | STRING(255)    | not null                         |
+| route              | STRING(255)    | not null                         |
+| locality           | STRING(255)    | not null                         |
+| administrativeArea | STRING(255)    | not null                         |
+| postalCode         | STRING(15)     | not null                         |
+| country            | STRING(255)    | not null                         |
+| createdAt          | datetime       | not null                         |
+| updatedAt          | datetime       | not null                         |
 
 ### Model Associations:
-* Sequelize `Tree` `belongsTo` `models.User`
-* Sequelize `Tree` `hasMany` `models.Review`
-* Sequelize `Tree` `belongsToMany` `models.User` through `ForestConnection` join table, `otherKey: 'userId'`, `foreignKey: 'treeId'` as `forestUsers`
+* Sequelize `Bathroom` `belongsTo` `models.User`, `foreignKey: 'bathroomOwnerId'`
+* Sequelize `Bathroom` `hasMany` `models.Review`, , `foreignKey: 'bathroomId'`
+
+* Sequelize `Bathroom` `belongsToMany` `models.User` through `UserBookBathroom` join table, `otherKey: 'bathroomId'`, `foreignKey: 'userId'` as `userBookBathrooms`
+* Sequelize `User` `belongsToMany` `models.Bathroom` through `UserFavBathroom` join table, `otherKey: 'bathroomId'`, `foreignKey: 'userId'` as `userFavBathrooms`
+* Sequelize `User` `belongsToMany` `models.Bathroom` through `Review` join table, `otherKey: 'treeId'`, `foreignKey: 'reviewerId'` as `UserReviewBathrooms`
+
+* Sequelize `Bathroom` `belongsToMany` `models.User` through `ForestConnection` join table, `otherKey: 'userId'`, `foreignKey: 'treeId'` as `forestUsers`
 * Sequelize `Tree` `belongsToMany` `models.User` through `Review` join table, `otherKey: 'reviewerId'`, `foreignKey: 'treeId'` as `reviewAuthors`
 
 ### Other details
