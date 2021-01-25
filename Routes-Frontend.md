@@ -15,7 +15,7 @@ Home Page
 * `/new` Display form to create a new bathroom
 
 ## `/bookings`
-* Display logged-in users bookings (requires auth)
+* Display logged-in user's bookings (requires auth)
 
 ## `/users/:id`
 * Display all bathrooms owned by that user
