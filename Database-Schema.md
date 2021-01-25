@@ -10,8 +10,8 @@ Schema for PostgresQL using Sequelize ORM
 | username       | STRING         | not null, unique, 30 chars or less |
 | email          | STRING         | not null, unique, 255 chars or less|
 | hashedPassword | STRING         | not null, STRING.BINARY            |
-| createdAt      | datetime       | not null                           |
-| updatedAt      | datetime       | not null                           |
+| createdAt      | DATETIME       | not null                           |
+| updatedAt      | DATETIME       | not null                           |
 
 ### Model Associations:
 * Sequelize `User` `hasMany` `models.Review`, `foreignKey: 'reviewerId'`
@@ -38,8 +38,8 @@ Schema for PostgresQL using Sequelize ORM
 | country            | STRING         | not null, 255 chars or less       |
 | lat                | DECIMAL        | not null, 2 before, 8 after dec   |
 | lng                | DECIMAL        | not null, 2 before, 8 after dec   |
-| createdAt          | datetime       | not null                          |
-| updatedAt          | datetime       | not null                          |
+| createdAt          | DATETIME       | not null                          |
+| updatedAt          | DATETIME       | not null                          |
 
 ### Model Associations:
 * Sequelize `Bathroom` `belongsTo` `models.User`, `foreignKey: 'bathroomOwnerId'`
@@ -61,8 +61,8 @@ Schema for PostgresQL using Sequelize ORM
 | bathroomId     | INT            | references Bathrooms table |
 | dateTime       | DATE           | not null                   |
 | timeLength     | INT            | not null                   |
-| createdAt      | datetime       | not null                   |
-| updatedAt      | datetime       | not null                   |
+| createdAt      | DATETIME       | not null                   |
+| updatedAt      | DATETIME       | not null                   |
 
 ### Model Associations
 * This is a `User` - `Bathroom` join table, associations are taken care of in those two tables
@@ -79,8 +79,8 @@ Schema for PostgresQL using Sequelize ORM
 | id             | INT            | not null, primary key      |
 | userId         | INT            | references Users table     |
 | bathroomId     | INT            | references Bathrooms table |
-| createdAt      | datetime       | not null                   |
-| updatedAt      | datetime       | not null                   |
+| createdAt      | DATETIME       | not null                   |
+| updatedAt      | DATETIME       | not null                   |
 
 ### Model Associations
 * This is a `User` - `Bathroom` join table, associations are taken care of in those two tables
@@ -100,8 +100,8 @@ Schema for PostgresQL using Sequelize ORM
 | cleanliness    | INT            | not null, 1 - 5             |
 | atmosphere     | INT            | not null, 1 - 5             |
 | privacy        | INT            | not null, 1 - 5             |
-| createdAt      | datetime       | not null                    |
-| updatedAt      | datetime       | not null                    |
+| createdAt      | DATETIME       | not null                    |
+| updatedAt      | DATETIME       | not null                    |
 
 ### Model Associations:
 * Sequelize `Review` `belongsTo` `models.User`
