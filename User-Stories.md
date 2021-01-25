@@ -5,7 +5,6 @@
 - [Nav Bar](https://github.com/zduvall/Toilet-Surfing/wiki/User-Stories#nav-bar)
 - [View Bathrooms](https://github.com/zduvall/Toilet-Surfing/wiki/User-Stories#view-bathrooms)
 - [View Specific Bathroom](https://github.com/zduvall/Toilet-Surfing/wiki/User-Stories#view-specific-bathroom)
-- [Book a Bathroom"](https://github.com/zduvall/Toilet-Surfing/wiki/User-Stories#book-a-bathroom)
 - [Create Bathroom](https://github.com/zduvall/Toilet-Surfing/wiki/User-Stories#create-bathroom)
 - [Review Bathroom](https://github.com/zduvall/Toilet-Surfing/wiki/User-Stories#review-bathroom)
 
