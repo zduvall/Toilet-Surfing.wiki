@@ -7,9 +7,9 @@ Schema for PostgresQL using Sequelize ORM
 | Attribute Name | Attribute Type |             Constraints            |
 |:--------------:|:--------------:|:----------------------------------:|
 | id             | int            | not null, primary key              |
-| username       | string         | not null, unique, 30 chars or less |
-| email          | string         | not null, unique, 255 chars or less|
-| hashedPassword | string         | not null, STRING.BINARY            |
+| username       | STRING         | not null, unique, 30 chars or less |
+| email          | STRING         | not null, unique, 255 chars or less|
+| hashedPassword | STRING.        | not null, STRING.BINARY            |
 | createdAt      | datetime       | not null                           |
 | updatedAt      | datetime       | not null                           |
 
@@ -23,21 +23,21 @@ Schema for PostgresQL using Sequelize ORM
 * `hashedPassword` - type of STRING.BINARY in sequelize
 
 ## Bathrooms 
-|   Attribute Name   | Attribute Type |            Constraints           |
-|:------------------:|:--------------:|:--------------------------------:|
-| id                 | int            | not null, primary key            |
-| bathroomOwnerId    | int            | not null, references Users table |
-| name               | STRING(50)     | not null, unique                 |
-| description        | STRING(1000)   |                                  |
-| picture            | STRING(2083)   |                                  |
-| streetNumber       | STRING(255)    | not null                         |
-| route              | STRING(255)    | not null                         |
-| locality           | STRING(255)    | not null                         |
-| administrativeArea | STRING(255)    | not null                         |
-| postalCode         | STRING(15)     | not null                         |
-| country            | STRING(255)    | not null                         |
-| createdAt          | datetime       | not null                         |
-| updatedAt          | datetime       | not null                         |
+|   Attribute Name   | Attribute Type |            Constraints            |
+|:------------------:|:--------------:|:---------------------------------:|
+| id                 | int            | not null, primary key             |
+| bathroomOwnerId    | int            | not null, references Users table  |
+| name               | STRING         | not null, unique, 50 chars or less|
+| description        | STRING         | 1000 chars or less                |
+| picture            | STRING         | 2083 chars or less                |
+| streetNumber       | STRING         | not null, 255 chars or less       |
+| route              | STRING         | not null, 255 chars or less       |
+| locality           | STRING         | not null, 255 chars or less       |
+| administrativeArea | STRING         | not null, 255 chars or less       |
+| postalCode         | STRING         | not null, 15 chars or less        |
+| country            | STRING         | not null, 255 chars or less       |
+| createdAt          | datetime       | not null                          |
+| updatedAt          | datetime       | not null                          |
 
 ### Model Associations:
 * Sequelize `Bathroom` `belongsTo` `models.User`, `foreignKey: 'bathroomOwnerId'`
@@ -89,17 +89,17 @@ Schema for PostgresQL using Sequelize ORM
 
 ## Reviews
 
-| Attribute Name | Attribute Type |         Constraints        |
-|:--------------:|:--------------:|:--------------------------:|
-| id             | int            | not null, primary key      |
-| reviewerId     | int            | references Users table     |
-| bathroomId     | int            | references Bathrooms table |
-| reviewText     | STRING(1000)   | not null                   |
-| cleanliness    | INT            | not null, 1 - 5            |
-| atmosphere     | INT            | not null, 1 - 5            |
-| privacy        | INT            | not null, 1 - 5            |
-| createdAt      | datetime       | not null                   |
-| updatedAt      | datetime       | not null                   |
+| Attribute Name | Attribute Type |         Constraints         |
+|:--------------:|:--------------:|:---------------------------:|
+| id             | int            | not null, primary key       |
+| reviewerId     | int            | references Users table      |
+| bathroomId     | int            | references Bathrooms table  |
+| reviewText     | STRING         | not null, 1000 chars or less|
+| cleanliness    | INT            | not null, 1 - 5             |
+| atmosphere     | INT            | not null, 1 - 5             |
+| privacy        | INT            | not null, 1 - 5             |
+| createdAt      | datetime       | not null                    |
+| updatedAt      | datetime       | not null                    |
 
 ### Model Associations:
 * Sequelize `Review` `belongsTo` `models.User`
