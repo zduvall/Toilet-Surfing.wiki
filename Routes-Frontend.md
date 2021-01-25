@@ -15,6 +15,9 @@ Home Page
 ## `/bookings`
 * Display logged-in users bookings (requires auth)
 
+## `/users/:id`
+* Display all bathrooms owned by that user
+
 ## `/messages`
 * Display all users logged in user has messaged
 * `/:userId` Display message history with identified user
