@@ -1,4 +1,4 @@
-# ** Welcome to the [Toilet Surfing](http://toiletsurfing.herokuapp.com/) wiki! **
+# **Welcome to the [Toilet Surfing](http://toiletsurfing.herokuapp.com/) wiki!**
 
 [Toilet Surfing](http://toiletsurfing.herokuapp.com/), a [Couch Surfing](https://www.couchsurfing.com/) clone, is an application that allows users to list, find, book, and review bathrooms. 
 
