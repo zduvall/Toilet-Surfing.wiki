@@ -2,11 +2,11 @@ The [Toilet Surfing](http://toiletsurfing.herokuapp.com/) API is organized aroun
 
 API routes are not user-facing and should only be used by developers.
 # Backend Routes
-* [`/api/session`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes---Backend-(API-documentation)#apisession)
-* [`/api/user`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes---Backend-(API-documentation)#apiuser)
-* [`/api/bathrooms`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes---Backend-(API-documentation)#apibathrooms)
-* [`/api/bookings`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes---Backend-(API-documentation)#apibookings)
-* [`/api/messages`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes---Backend-(API-documentation)#apimessages)
+* [`/api/session`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Backend-(API-documentation)#apisession)
+* [`/api/user`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Backend-(API-documentation)#apiuser)
+* [`/api/bathrooms`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Backend-(API-documentation)#apibathrooms)
+* [`/api/bookings`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Backend-(API-documentation)#apibookings)
+* [`/api/messages`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Backend-(API-documentation)#apimessages)
 
 ## /api/session
 * POST: log in user
