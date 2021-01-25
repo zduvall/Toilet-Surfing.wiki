@@ -2,6 +2,7 @@
 * [`/`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Frontend#)
 * [`/bathrooms`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Frontend#bathrooms)
 * [`/bookings`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Frontend#bookings)
+* [`/users/:id`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Frontend#usersid)
 * [`/messages`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Frontend#messages)
 
 ## `/`
