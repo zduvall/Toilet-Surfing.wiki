@@ -269,7 +269,7 @@ As a **logged in user**, I want to be able to **view my own and others' user pag
 ### Questions
 
 - How will a user navigate to their own bathrooms page?
-  - By clicking on "My Toilets" in profile dropdown in the [navbar]().
+  - By clicking on "My Toilets" in profile dropdown in the [navbar](https://github.com/zduvall/Toilet-Surfing/wiki/User-Stories#nav-bar).
 - How will the user's page look?
   - At the top of the page it will say "`userName`'s Forest", followed by their "`userName`'s Climber Score" ([handled below](https://github.com/zduvall/Toilet-Surfing/wiki/User-Stories#climber-score), defaults to `0`) an unordered list of "bathrooms I have climbed" and then "bathrooms I want to climb".
   - Formatting can be the same as the `/bathrooms` view
