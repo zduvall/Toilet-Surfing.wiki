@@ -60,7 +60,7 @@ Schema for PostgresQL using Sequelize ORM
 | userId         | INT            | references Users table     |
 | bathroomId     | INT            | references Bathrooms table |
 | dateTime       | DATE           | not null                   |
-| timeLength     | INT            | not null                   |
+| timeLength     | INT            | not null, 1 - 8            |
 | createdAt      | DATETIME       | not null                   |
 | updatedAt      | DATETIME       | not null                   |
 
