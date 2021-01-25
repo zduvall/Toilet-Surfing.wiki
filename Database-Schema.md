@@ -70,7 +70,7 @@ Schema for PostgresQL using Sequelize ORM
 ### Other details
 * This join table will keep track of users booking bathrooms
 * `dateTime` represents the time a booking starts
-* `timeLength` will be stored as an integer representing 15-minute increments
+* `timeLength` will be stored as an integer representing 15-minute increments, must be between 1 and 8
 
 ## UserFavBathrooms 
 
