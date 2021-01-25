@@ -1,7 +1,7 @@
 # User-facing routes
-* [`/`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes---Frontend#)
-* [`/bathrooms`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes---Frontend#bathrooms)
-* [`/bookings`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes---Frontend#bookings)
+* [`/`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Frontend#)
+* [`/bathrooms`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Frontend#bathrooms)
+* [`/bookings`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Frontend#bookings)
 
 ## `/`
 Home Page
