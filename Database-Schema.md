@@ -116,12 +116,12 @@ DB Schema can also be viewed [here](https://drive.google.com/file/d/1bizP1aOhGEW
 | Attribute Name | Attribute Type |         Constraints         |
 |:--------------:|:--------------:|:---------------------------:|
 | id             | INT            | not null, primary key       |
-| userFromId     | INT            | references Users table      |
-| userToId       | INT            | references Users table      |
+| senderId       | INT            | references Users table      |
+| receiverId     | INT            | references Users table      |
 | message        | STRING         | not null, 1000 chars or less|
 | createdAt      | DATETIME       | not null                    |
 | updatedAt      | DATETIME       | not null                    |
 
 ### Model Associations:
-* Sequelize `Message` `belongsTo` `models.User` as `messageFromUser`
-* Sequelize `Message` `belongsTo` `models.User` as `messageToUser`
+* Sequelize `Message` `belongsTo` `models.User` as `sender`
+* Sequelize `Message` `belongsTo` `models.User` as `receiver`
