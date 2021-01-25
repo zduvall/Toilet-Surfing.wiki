@@ -102,6 +102,7 @@ DB Schema can also be viewed [here](https://drive.google.com/file/d/1TDGTklyu1SF
 | cleanliness    | INT            | not null, 1 - 5             |
 | atmosphere     | INT            | not null, 1 - 5             |
 | privacy        | INT            | not null, 1 - 5             |
+| ownerQuality   | INT            | not null, 1 - 5             |
 | createdAt      | DATETIME       | not null                    |
 | updatedAt      | DATETIME       | not null                    |
 
