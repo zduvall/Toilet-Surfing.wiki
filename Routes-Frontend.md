@@ -2,7 +2,7 @@
 * [`/`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Frontend#)
 * [`/bathrooms`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Frontend#bathrooms)
 * [`/bookings`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Frontend#bookings)
-* [`/reviews/new`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Frontend#reviewsnew)
+* [`/reviews/new`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Frontend#reviews)
 * [`/users/:id`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Frontend#usersid)
 * [`/messages`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Frontend#messages)
 
@@ -15,8 +15,8 @@
 * `/:bathroomId` Display single bathroom view and associated reviews
 * `/new` Display modal form to create a new bathroom
 
-## `/reviews/new`
-* Display modal form to create a new review on the given bathroom
+## `/reviews`
+* `/new` Display modal form to create a new review on the given bathroom
 
 ## `/bookings`
 * Display logged-in user's bookings (requires auth)
