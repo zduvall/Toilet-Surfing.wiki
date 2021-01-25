@@ -123,4 +123,5 @@ DB Schema can also be viewed [here](https://drive.google.com/file/d/1f4AqPFBEksv
 | updatedAt      | DATETIME       | not null                    |
 
 ### Model Associations:
-* Sequelize `Message` `belongsTo` `models.User`
+* Sequelize `Message` `belongsTo` `models.User` as `messageFromUser`
+* Sequelize `Message` `belongsTo` `models.User` as `messageToUser`
