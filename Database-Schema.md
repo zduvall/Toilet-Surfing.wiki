@@ -18,7 +18,7 @@ Schema for PostgresQL using Sequelize ORM
 * Sequelize `User` `hasMany` `models.Bathroom`, `foreignKey: 'bathroomOwnerId'`
 * Sequelize `User` `belongsToMany` `models.Bathroom` through `UserBookBathroom` join table, `otherKey: 'bathroomId'`, `foreignKey: 'userId'` as `userBookBathrooms`
 * Sequelize `User` `belongsToMany` `models.Bathroom` through `UserFavBathroom` join table, `otherKey: 'bathroomId'`, `foreignKey: 'userId'` as `userFavBathrooms`
-* Sequelize `User` `belongsToMany` `models.Bathroom` through `Review` join table, `otherKey: 'treeId'`, `foreignKey: 'reviewerId'` as `UserReviewBathrooms`
+* Sequelize `User` `belongsToMany` `models.Bathroom` through `Review` join table, `otherKey: 'bathroomId'`, `foreignKey: 'reviewerId'` as `UserReviewBathrooms`
 ### Other details
 * `hashedPassword` - type of STRING.BINARY in sequelize
 
@@ -43,60 +43,67 @@ Schema for PostgresQL using Sequelize ORM
 * Sequelize `Bathroom` `belongsTo` `models.User`, `foreignKey: 'bathroomOwnerId'`
 * Sequelize `Bathroom` `hasMany` `models.Review`, , `foreignKey: 'bathroomId'`
 
-* Sequelize `Bathroom` `belongsToMany` `models.User` through `UserBookBathroom` join table, `otherKey: 'bathroomId'`, `foreignKey: 'userId'` as `userBookBathrooms`
-* Sequelize `User` `belongsToMany` `models.Bathroom` through `UserFavBathroom` join table, `otherKey: 'bathroomId'`, `foreignKey: 'userId'` as `userFavBathrooms`
-* Sequelize `User` `belongsToMany` `models.Bathroom` through `Review` join table, `otherKey: 'treeId'`, `foreignKey: 'reviewerId'` as `UserReviewBathrooms`
-
-* Sequelize `Bathroom` `belongsToMany` `models.User` through `ForestConnection` join table, `otherKey: 'userId'`, `foreignKey: 'treeId'` as `forestUsers`
-* Sequelize `Tree` `belongsToMany` `models.User` through `Review` join table, `otherKey: 'reviewerId'`, `foreignKey: 'treeId'` as `reviewAuthors`
+* Sequelize `Bathroom` `belongsToMany` `models.User` through `UserBookBathroom` join table, `otherKey: 'userId'`, `foreignKey: 'bathroomId'` as `userBookBathrooms`
+* Sequelize `Bathroom` `belongsToMany` `models.User` through `UserFavBathroom` join table, `otherKey: 'userId'`, `foreignKey: 'bathroomId'` as `userFavBathrooms`
+* Sequelize `Bathroom` `belongsToMany` `models.User` through `Review` join table, `otherKey: 'reviewerId'`, `foreignKey: 'bathroomId'` as `UserReviewBathrooms`
 
 ### Other details
-* `cityState` is for the city and/or state the tree is in (or closest city and/or state)
-* `detLocation` is for a detailed description of where it is
-* `avgDifficulty` frontend representations: easy, medium, hard, danger
-* `avgFunFactor` frontend representations: boring, okay, enjoyable, amazing
-* `avgViewFromTop` frontend representations: dull, good, great, mesmerizing
-* `coordinates` is a stretch goal
+* `picture` is a URL connected to AWS
 
-## ForestConnections 
+## UserBookBathrooms
 
-| Attribute Name | Attribute Type |            Constraints           |
-|:--------------:|:--------------:|:--------------------------------:|
-| id             | int            | not null, primary key            |
-| climbStatus    | boolean        | not null                         |
-| favStatus      | boolean        | not null, defaults false         |
-| userId         | int            | not null, references Users table |
-| treeId         | int            | not null, references Trees table |
-| createdAt      | datetime       | not null                         |
-| updatedAt      | datetime       | not null                         |
+| Attribute Name | Attribute Type |         Constraints        |
+|:--------------:|:--------------:|:--------------------------:|
+| id             | int            | not null, primary key      |
+| userId         | int            | references Users table     |
+| bathroomId     | int            | references Bathrooms table |
+| dateTime       | DATE           | not null                   |
+| timeLength     | INT            | not null                   |
+| createdAt      | datetime       | not null                   |
+| updatedAt      | datetime       | not null                   |
 
 ### Model Associations
-* This is the `User` - `Tree` join table, associations are taken care of in those associations
+* This is a `User` - `Bathroom` join table, associations are taken care of in those two tables
 
 ### Other details
-* `climbStatus` frontend representations: `true` = "climbed", `false` = "want to climb"
-* Stretch goal: `favStatus` is available to toggle after a tree is in your forest
-  * Frontend representations: `true` = "favorite", false = "no indication"
+* This join table will keep track of users booking bathrooms
+* `dateTime` represents the time a booking starts
+* `timeLength` will be stored as an integer representing 15-minute increments
+
+## UserFavBathrooms 
+
+| Attribute Name | Attribute Type |         Constraints        |
+|:--------------:|:--------------:|:--------------------------:|
+| id             | int            | not null, primary key      |
+| userId         | int            | references Users table     |
+| bathroomId     | int            | references Bathrooms table |
+| createdAt      | datetime       | not null                   |
+| updatedAt      | datetime       | not null                   |
+
+### Model Associations
+* This is a `User` - `Bathroom` join table, associations are taken care of in those two tables
+
+### Other details
+* This join table will keep track of users favoriting bathrooms
+* If it exists, that means the bathroom is favorited
 
 ## Reviews
 
-| Attribute Name | Attribute Type |            Constraints           |
-|:--------------:|:--------------:|:--------------------------------:|
-| id             | int            | not null, primary key            |
-| reviewText     | text           |                                  |
-| treeId         | int            | not null, references Trees table |
-| reviewerId     | int            | not null, references Users table |
-| difficulty     | int            | not null, 1 - 4                  |
-| funFactor      | int            | not null, 1 - 4                  |
-| viewFromTop    | int            | not null, 1 - 4                  |
-| createdAt      | datetime       | not null                         |
-| updatedAt      | datetime       | not null                         |
+| Attribute Name | Attribute Type |         Constraints        |
+|:--------------:|:--------------:|:--------------------------:|
+| id             | int            | not null, primary key      |
+| reviewerId     | int            | references Users table     |
+| bathroomId     | int            | references Bathrooms table |
+| reviewText     | STRING(1000)   | not null                   |
+| cleanliness    | INT            | not null, 1 - 5            |
+| atmosphere     | INT            | not null, 1 - 5            |
+| privacy        | INT            | not null, 1 - 5            |
+| createdAt      | datetime       | not null                   |
+| updatedAt      | datetime       | not null                   |
 
 ### Model Associations:
 * Sequelize `Review` `belongsTo` `models.User`
-* Sequelize `Review` `belongsTo` `models.Tree`
+* Sequelize `Review` `belongsTo` `models.Bathroom`
 
 ### Other details
-* `difficulty` frontend representations in form dropdown: easy, medium, hard, danger
-* `funFactor` frontend representations in form dropdown: boring, okay, enjoyable, amazing
-* `viewFromTop` frontend representations in form dropdown: dull, good, great, mesmerizing
+* `cleanliness`, `atmosphere`, and `privacy` will be range elements from 1 to 5 
