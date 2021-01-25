@@ -11,7 +11,8 @@ Home Page
 
 ## `/bathrooms`
 * Display all bathrooms with given search criteria
-* `/bathroomId` Display single bathroom view and associated reviews
+* `/:bathroomId` Display single bathroom view and associated reviews
+* `/new` Display form to create a new bathroom
 
 ## `/bookings`
 * Display logged-in users bookings (requires auth)
