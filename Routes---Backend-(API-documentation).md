@@ -1,16 +1,18 @@
 The [Toilet Surfing](http://toiletsurfing.herokuapp.com/) API is organized around REST. Our API has predictable resource oriented URLs, accepts JSON-encoded request bodies, returns JSON-encoded responses, and uses standard HTTP response codes and verbs.
 
 API routes are not user-facing and should only be used by developers.
+# Backend Routes
+* [`/api/session`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes---Backend-(API-documentation)#apisession)
 
-# /api/session
+## /api/session
 * POST: log in user
 * DELETE: log out user
 * GET: restore session user
 
-# /api/user
+## /api/user
 * POST: create user
 
-# /api/bathrooms
+## /api/bathrooms
 * GET: return all bathrooms and associated reviews
 * POST: create new bathroom 
 * POST `/:bathroomId/book`: create new booking 
@@ -22,9 +24,8 @@ API routes are not user-facing and should only be used by developers.
 * POST `/:bathroomId/fav`: create new favorite bathroom
 * DLETE `/:bathroomId/fav`: delete favorite bathroom
 
-# /api/bookings
+## /api/bookings
 * GET: return all bookings for logged in user
 
-
-# /api/messages
+## /api/messages
 * GET: return all messages for logged in user
