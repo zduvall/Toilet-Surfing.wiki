@@ -1,5 +1,5 @@
 User-facing routes
-* [`/`](https://github.com/zduvall/GoodTrees/wiki/Frontend-Routes#/)
+* [`/`](https://github.com/zduvall/Toilet-Surfing/wiki/Frontend-Routes#/)
 
 ## `/`
 Home Page
