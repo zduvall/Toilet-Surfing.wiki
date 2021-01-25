@@ -123,5 +123,4 @@ DB Schema can also be viewed [here](https://drive.google.com/file/d/1f4AqPFBEksv
 | updatedAt      | DATETIME       | not null                    |
 
 ### Model Associations:
-* Sequelize `Review` `belongsTo` `models.User`
-* Sequelize `Review` `belongsTo` `models.Bathroom`
+* Sequelize `Message` `belongsTo` `models.User`
