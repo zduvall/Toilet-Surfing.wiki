@@ -1,9 +1,9 @@
 # User-facing routes
-* [`/bathrooms`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Frontend#bathrooms)
-* [`/reviews`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Frontend#reviews)
-* [`/bookings`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Frontend#bookings)
-* [`/users/:id`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Frontend#usersid)
-* [`/messages`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-Frontend#messages)
+* [`/bathrooms`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-(Frontend)#bathrooms)
+* [`/reviews`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-(Frontend)#reviews)
+* [`/bookings`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-(Frontend)#bookings)
+* [`/users/:id`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-(Frontend)#usersid)
+* [`/messages`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-(Frontend)#messages)
 
 ## `/`
 * Display home page
