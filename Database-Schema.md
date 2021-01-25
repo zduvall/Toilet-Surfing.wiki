@@ -2,7 +2,7 @@ Schema for PostgresQL using Sequelize ORM
 
 ![Toilet Surfing Database Schema](https://drive.google.com/uc?export=view&id=1NTkS45MqksqBNfMu9_QQiwPGeLMLmVhn)
 
-Or view here: https://drive.google.com/file/d/1NTkS45MqksqBNfMu9_QQiwPGeLMLmVhn/view?usp=sharing
+Or view [here](https://drive.google.com/file/d/1NTkS45MqksqBNfMu9_QQiwPGeLMLmVhn/view?usp=sharing)
 
 ## Users
 
