@@ -111,3 +111,17 @@ DB Schema can also be viewed [here](https://drive.google.com/file/d/1f4AqPFBEksv
 
 ### Other details
 * `cleanliness`, `atmosphere`, and `privacy` will be range elements from 1 to 5 
+
+## Messages
+| Attribute Name | Attribute Type |         Constraints         |
+|:--------------:|:--------------:|:---------------------------:|
+| id             | INT            | not null, primary key       |
+| userFromId     | INT            | references Users table      |
+| userToId       | INT            | references Users table      |
+| message        | STRING         | not null, 1000 chars or less|
+| createdAt      | DATETIME       | not null                    |
+| updatedAt      | DATETIME       | not null                    |
+
+### Model Associations:
+* Sequelize `Review` `belongsTo` `models.User`
+* Sequelize `Review` `belongsTo` `models.Bathroom`
