@@ -98,7 +98,7 @@ DB Schema can also be viewed [here](https://drive.google.com/file/d/1TDGTklyu1SF
 | id             | INT            | not null, primary key       |
 | reviewerId     | INT            | references Users table      |
 | bathroomId     | INT            | references Bathrooms table  |
-| reviewText     | STRING         | not null, 1000 chars or less|
+| reviewText     | STRING         | not null, 200 chars or less|
 | cleanliness    | INT            | not null, 1 - 5             |
 | atmosphere     | INT            | not null, 1 - 5             |
 | privacy        | INT            | not null, 1 - 5             |
@@ -119,7 +119,7 @@ DB Schema can also be viewed [here](https://drive.google.com/file/d/1TDGTklyu1SF
 | id             | INT            | not null, primary key       |
 | senderId       | INT            | references Users table      |
 | receiverId     | INT            | references Users table      |
-| message        | STRING         | not null, 1000 chars or less|
+| message        | STRING         | not null, 200 chars or less|
 | createdAt      | DATETIME       | not null                    |
 | updatedAt      | DATETIME       | not null                    |
 
