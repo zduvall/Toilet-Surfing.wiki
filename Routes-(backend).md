@@ -13,11 +13,12 @@ API routes are not user-facing and should only be used by developers.
 * DELETE: log out user
 * GET: restore session user
 
-## /api/user
+## /api/users
+* GET: return all users
 * POST: create user
 
 ## /api/bathrooms
-* GET: return all bathrooms and associated reviews
+* GET: return all bathrooms
 * POST: create new bathroom 
 * POST `/:bathroomId/book`: create new booking 
 * PATCH `/:bathroomId/book`: update booking 
