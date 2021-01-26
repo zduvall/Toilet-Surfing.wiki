@@ -30,7 +30,7 @@ DB Schema can also be viewed [here](https://drive.google.com/file/d/1TDGTklyu1SF
 | id                 | INT            | not null, primary key             |
 | bathroomOwnerId    | INT            | not null, references Users table  |
 | name               | STRING         | not null, unique, 50 chars or less|
-| description        | STRING         | 1000 chars or less                |
+| description        | STRING         | 200 chars or less                |
 | picture            | STRING         | 2083 chars or less                |
 | streetNumber       | STRING         | not null, 255 chars or less       |
 | route              | STRING         | not null, 255 chars or less       |
