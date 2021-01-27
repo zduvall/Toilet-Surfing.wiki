@@ -29,8 +29,8 @@ DB Schema can also be viewed [here](https://drive.google.com/file/d/1TDGTklyu1SF
 |:------------------:|:--------------:|:---------------------------------:|
 | id                 | INT            | not null, primary key             |
 | bathroomOwnerId    | INT            | not null, references Users table  |
-| name               | STRING         | not null, unique, 50 chars or less|
-| description        | STRING         | 200 chars or less                |
+| name               | STRING         | not null, unique, 4 - 50 chars    |
+| description        | STRING         | not null, 20 - 200 chars          |
 | picture            | STRING         | 2083 chars or less                |
 | streetNumber       | STRING         | not null, 255 chars or less       |
 | route              | STRING         | not null, 255 chars or less       |
