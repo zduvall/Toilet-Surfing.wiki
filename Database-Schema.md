@@ -31,7 +31,7 @@ DB Schema can also be viewed [here](https://drive.google.com/file/d/1TDGTklyu1SF
 | bathroomOwnerId    | INT            | not null, references Users table  |
 | name               | STRING         | not null, unique, 4 - 50 chars    |
 | description        | STRING         | not null, 20 - 200 chars          |
-| picture            | STRING         | not null, 2083 chars or less      |
+| imageUrl           | STRING         | not null, 2083 chars or less      |
 | streetNumber       | STRING         | not null, 255 chars or less       |
 | route              | STRING         | not null, 255 chars or less       |
 | locality           | STRING         | not null, 255 chars or less       |
