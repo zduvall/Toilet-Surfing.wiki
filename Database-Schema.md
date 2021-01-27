@@ -38,8 +38,8 @@ DB Schema can also be viewed [here](https://drive.google.com/file/d/1TDGTklyu1SF
 | administrativeArea | STRING         | not null, 255 chars or less       |
 | postalCode         | STRING         | not null, 15 chars or less        |
 | country            | STRING         | not null, 255 chars or less       |
-| lat                | DECIMAL        | not null, 3 before, 8 after dec   |
-| lng                | DECIMAL        | not null, 3 before, 8 after dec   |
+| lat                | DECIMAL        | not null, 3 before & 8 after dec  |
+| lng                | DECIMAL        | not null, 3 before & 8 after dec  |
 | createdAt          | DATETIME       | not null                          |
 | updatedAt          | DATETIME       | not null                          |
 
