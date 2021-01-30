@@ -62,8 +62,8 @@ DB Schema can also be viewed [here](https://drive.google.com/file/d/1TDGTklyu1SF
 | id             | INT            | not null, primary key      |
 | userId         | INT            | references Users table     |
 | bathroomId     | INT            | references Bathrooms table |
-| dateTime       | DATE           | not null                   |
-| timeLength     | INT            | not null, 1 - 16           |
+| dateTimeStart  | DATE           | not null                   |
+| dateTimeEnd    | DATE           | not null                   |
 | createdAt      | DATETIME       | not null                   |
 | updatedAt      | DATETIME       | not null                   |
 
