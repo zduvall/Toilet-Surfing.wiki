@@ -20,9 +20,6 @@ API routes are not user-facing and should only be used by developers.
 ## /api/bathrooms
 * GET: return all bathrooms
 * POST: create new bathroom 
-* POST `/:bathroomId/book`: create new booking 
-* PATCH `/:bathroomId/book`: update booking 
-* DELETE `/:bathroomId/book`: delete booking 
 * POST `/:bathroomId/review`: create new review
 * PATCH `/:bathroomId/review`: update review
 * DELETE `/:bathroomId/review`: delete review
@@ -31,6 +28,8 @@ API routes are not user-facing and should only be used by developers.
 
 ## /api/bookings
 * GET: return all bookings for logged in user
+* POST `/bookings` create new booking 
+* DELETE `/bookings/:bookingId`: delete booking 
 
 ## /api/messages
 * GET: return all messages for logged in user
