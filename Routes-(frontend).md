@@ -1,6 +1,8 @@
-## This website is all on a single page, therefore the only frontend route is the root `/`
+# User-facing routes
 
-<!-- # User-facing routes
+* This website is all on a single page, therefore the only frontend route is the root `/`
+
+<!-- 
 * [`/bathrooms`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-(frontend)#bathrooms)
 * [`/reviews`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-(frontend)#reviews)
 * [`/bookings`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-(frontend)#bookings)
