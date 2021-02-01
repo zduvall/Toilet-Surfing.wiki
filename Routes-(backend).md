@@ -20,6 +20,7 @@ API routes are not user-facing and should only be used by developers.
 ## /api/bathrooms
 * GET: return all bathrooms
 * POST: create new bathroom 
+* PATCH `/:bathroomId`: update bathroom
 * POST `/:bathroomId/review`: create new review
 * PATCH `/:bathroomId/review`: update review
 * DELETE `/:bathroomId/review`: delete review
