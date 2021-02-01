@@ -1,5 +1,7 @@
 # User-facing routes
 
+## `/`
+
 * This website is all on a single page, therefore the only frontend route is the root `/`
 
 <!-- 
