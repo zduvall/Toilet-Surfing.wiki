@@ -1,4 +1,6 @@
-# User-facing routes
+# This website is all on a single page, therefore the only frontend route is the root `/`
+
+<!-- # User-facing routes
 * [`/bathrooms`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-(frontend)#bathrooms)
 * [`/reviews`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-(frontend)#reviews)
 * [`/bookings`](https://github.com/zduvall/Toilet-Surfing/wiki/Routes-(frontend)#bookings)
@@ -25,4 +27,4 @@
 
 ## `/messages`
 * Display all users logged in user has messaged
-* `/:userId` Display message history with identified user
+* `/:userId` Display message history with identified user -->
