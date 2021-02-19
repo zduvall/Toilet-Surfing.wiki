@@ -85,7 +85,7 @@ As an **unauthorized user**, I want to **be able to sign up for the website via 
 **Given** that I'm a logged-out user and
 
 1. **When** I'm on the `/` route and click "Sign Up"
-   - **Then** there will be a login form with an email or username and password field and a "Log In" button to submit the form.
+   - **Then** there will be a sign up form with an email or username and password field and a "Log In" button to submit the form.
 2. **When** I try to fill out the form with any invalid or non-unique information
    - **Then** at the bottom of the form, I will see corresponding errors.
 3. **When** I try to fill out the form with a valid username, email and password and press the "Sign In" button
