@@ -1,5 +1,5 @@
 # 1. Bathrooms
-  * Bathrooms with name, owner, description, average scores, and location
+* Bathrooms with name, owner, description, average scores, and location
 # 2. Bookings
 * Book 15-minute increments slots with price sum
 # 3. Bathrooms search
